@@ -205,8 +205,9 @@ p{margin:0 0 16px;color:var(--ink-soft)}
 }
 .links .btn-accent:hover{background:var(--accent);color:var(--card)}
 .qr{display:flex;align-items:center;gap:16px;margin:18px 0 12px;font-size:.92rem;color:var(--ink-soft)}
-.qr img{flex:0 0 auto;width:170px;height:auto;mix-blend-mode:multiply}
+.qr img{flex:0 0 auto;width:200px;height:auto;mix-blend-mode:multiply}
 .qr p{margin:0}
+@media (max-width:520px){.qr{flex-direction:column;align-items:flex-start;gap:8px}.qr img{width:180px}}
 .place .pending{margin:14px 0 0;font-size:.92rem}
 .card{background:var(--card);border:1px solid var(--line);padding:23px 25px}
 .card p:last-child{margin-bottom:0}
@@ -588,7 +589,7 @@ nav .sprak{margin:5px 0 0 6px}
           <a class="btn-accent" href="https://booking.profitroom.com/en/hotelastoriabled1/pricelist/offers/1086720/?check-in=2027-07-16&amp;check-out=2027-07-18&amp;currency=EUR&amp;r1_adults=2&amp;no-cache=1&amp;codes=wedding" target="_blank" rel="noopener"><span lang="nb">Book med rabatt</span><span lang="en">Book with discount</span></a>
           <a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Astoria+Bled,+Pre%C5%A1ernova+cesta+44,+4260+Bled,+Slovenia" target="_blank" rel="noopener"><span lang="nb">Se på kart</span><span lang="en">View on map</span></a>
         </p>
-        <figure class="qr"><img src="bilder/qr-hotell.png" alt="QR-kode til rabattert booking på Hotel Astoria Bled" width="409" height="454" loading="lazy" onerror="this.parentNode.remove()"><figcaption><p lang="nb">Eller skann QR-koden med mobilen for å komme rett til bookingen med rabatt.</p><p lang="en">Or scan the QR code with your phone to go straight to the discounted booking.</p></figcaption></figure>
+        <figure class="qr"><img src="bilder/qr-hotell.png" alt="QR-kode til rabattert booking på Hotel Astoria Bled" width="1000" height="1080" loading="lazy" onerror="this.parentNode.remove()"><figcaption><p lang="nb">Eller skann QR-koden med mobilen for å komme rett til bookingen med rabatt.</p><p lang="en">Or scan the QR code with your phone to go straight to the discounted booking.</p></figcaption></figure>
         <p lang="nb">Siste frist for å få rabatten er 31.03.2027.</p><p lang="en">The deadline for the discount is 31 March 2027.</p>
       </div>
       <figure class="illu illu-mid"><img src="bilder/overnatting.jpg" alt="Hotell ved Bledsjøen med terrasse og blomsterkasser, slottet på klippen bak" loading="lazy" onerror="this.parentNode.remove()"></figure>
